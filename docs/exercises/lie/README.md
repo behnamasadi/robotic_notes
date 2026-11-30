@@ -1,7 +1,7 @@
 # Exercises for the Lie series
 
 One notebook per video of the series *from "why can't I add two rotations" to on-manifold
-optimisation*, and on to Sim(3) and SL(4) (18 videos). Watch the video, then work through its notebook. Each has a few
+optimisation*, and on to Sim(3), SL(4) and continuous-time trajectories (19 videos). Watch the video, then work through its notebook. Each has a few
 exercises: a calculation by hand whose answer is a number the video says, a short proof, and a
 little code on EuRoC MH_01 or on a simulation, the same data the video uses.
 
@@ -45,3 +45,4 @@ the ETH Research Collection, <https://doi.org/10.3929/ethz-b-000690084>), unzip 
 | 16 | On-Manifold Optimisation in Code: manif and Ceres | | [16_manif_exercises.ipynb](16_manif_exercises.ipynb) |
 | 17 | Sim(3): Poses with a Scale, and the Loop Closure That Fixes Monocular Drift | 6 | [17_sim3_group_exercises.ipynb](17_sim3_group_exercises.ipynb) |
 | 18 | SL(4): the 4 × 4 Matrices with Determinant One, and Joining Maps That Have No Calibration | 6 | [18_sl4_group_exercises.ipynb](18_sl4_group_exercises.ipynb) |
+| 19 | Continuous-Time Trajectories: a B-Spline on a Lie Group, and the IMU as a Measurement at Any Time | 6 | [19_continuous_time_exercises.ipynb](19_continuous_time_exercises.ipynb) |
