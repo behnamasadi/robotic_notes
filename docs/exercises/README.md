@@ -1,6 +1,6 @@
 # Exercises for the IMU series
 
-One notebook per video of the series *from "what is an IMU" to sensor fusion* (25 videos). Watch the video, then work through its notebook. Every question can be solved from what the video teaches.
+One notebook per video of the series *from "what is an IMU" to sensor fusion* (28 videos: 1–25, and 12a–12c on sensor error modelling). Watch the video, then work through its notebook. Every question can be solved from what the video teaches.
 
 Each notebook has 30–47 questions in the video's order, easy ones first in each section, tagged by kind:
 `[explain]` in your own words · `[by hand]` on paper · `[compute]` on the real EuRoC MH_01 data · `[derive]` / `[prove]` · `[what if]` change one assumption, predict, then check · `[code]` implement a piece of the method, including find-the-bug and which-plot-is-which. Each ends with a mini-project that puts the whole video together.
@@ -8,6 +8,8 @@ Each notebook has 30–47 questions in the video's order, easy ones first in eac
 **Try each question before opening its solution.** Solutions are folded under *Solution*; every number in them is printed by code in the notebook, not typed.
 
 Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matching notebook in `docs/`. Anything synthetic is labelled.
+
+**12a–12c** were added later and use the shorter format of the Lie series: 7–9 exercises, each a few numbered questions, with every solution checked against the video's numbers by hidden code. The question counts below are those numbered questions. Besides EuRoC MH_01, they use the TUM VI 111-hour static IMU log, reduced to a one-minute summary; each notebook's data cell says where to get the public log and how to make the summary (`TUMVI_SUMMARY`).
 
 | # | Video | Questions | Notebook |
 |---|---|---|---|
@@ -23,6 +25,9 @@ Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matc
 | 10 | Allan Variance — Measure Your IMU's Noise Yourself | 32 | [10_allan_variance_exercises.ipynb](10_allan_variance_exercises.ipynb) |
 | 11 | Magnetometer Calibration — Hard Iron, Soft Iron, and the Ellipsoid Fit | 40 | [11_mag_calibration_exercises.ipynb](11_mag_calibration_exercises.ipynb) |
 | 12 | A Kalman Filter on an IMU — Tilt Angle and Gyro Bias | 37 | [12_imu_kalman_tilt_exercises.ipynb](12_imu_kalman_tilt_exercises.ipynb) |
+| 12a | Gauss–Markov Bias: When the Random Walk Is the Wrong Model, and How a Bias Joins the Filter State | 32 | [12a_gauss_markov_bias_exercises.ipynb](12a_gauss_markov_bias_exercises.ipynb) |
+| 12b | Allan Variance Is a Wavelet Variance — Fitting Every Noise at Once with GMWM | 31 | [12b_wavelet_variance_gmwm_exercises.ipynb](12b_wavelet_variance_gmwm_exercises.ipynb) |
+| 12c | Can a MEMS IMU Find North? Gyrocompassing and the Earth's Rate | 33 | [12c_gyrocompassing_exercises.ipynb](12c_gyrocompassing_exercises.ipynb) |
 | 13 | The Error-State Kalman Filter | 35 | [13_eskf_exercises.ipynb](13_eskf_exercises.ipynb) |
 | 14 | GNSS + IMU — a position fix in the error-state Kalman filter | 37 | [14_gnss_imu_exercises.ipynb](14_gnss_imu_exercises.ipynb) |
 | 15 | Monocular Scale — Why One Camera Can't Measure Size, and an IMU Can | 35 | [15_vio_scale_exercises.ipynb](15_vio_scale_exercises.ipynb) |
@@ -37,4 +42,6 @@ Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matc
 | 24 | The Heading Nobody Measured: why VIO yaw drifts, and what fixes it | 34 | [24_vio_yaw_exercises.ipynb](24_vio_yaw_exercises.ipynb) |
 | 25 | LiDAR-inertial odometry: why a LiDAR needs an IMU | 45 | [25_lio_basics_exercises.ipynb](25_lio_basics_exercises.ipynb) |
 
-**917 questions in total.**
+**1,013 questions in total.**
+
+Other series: [the Lie series](lie/README.md) (19 videos) and [the Adjustment & Reliability series](adjustment/README.md) (3 videos: reliability, the three forms of least squares, pre-analysis).
