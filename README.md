@@ -211,7 +211,10 @@ pip install jupyterlab
 - [1. Velocity-based (dead reckoning)](docs/differential_drive_robots_and_wheel_odometry.ipynb#1-velocity-based-dead-reckoning)
   - [1.1 Forward Kinematics](docs/differential_drive_robots_and_wheel_odometry.ipynb#11-forward-kinematics)
   - [1.2 Inverse Kinematics of Differential Drive Robots](docs/differential_drive_robots_and_wheel_odometry.ipynb#12-inverse-kinematics-of-differential-drive-robots)
-- [2. Odometry-based Motion Model](docs/differential_drive_robots_and_wheel_odometry.ipynb#2-odometry-based-motion-model)
+- [2. From encoder ticks to a pose](docs/differential_drive_robots_and_wheel_odometry.ipynb#2-from-encoder-ticks-to-a-pose)
+- [3. Odometry-based Motion Model](docs/differential_drive_robots_and_wheel_odometry.ipynb#3-odometry-based-motion-model)
+  - [Noise model and the Jacobian V_t](docs/differential_drive_robots_and_wheel_odometry.ipynb#noise-model-and-the-jacobian-v_t-with-respect-to-the-control)
+- [4. Why wheel odometry drifts](docs/differential_drive_robots_and_wheel_odometry.ipynb#4-why-wheel-odometry-drifts)
 - [Nonlinear uncertainty model associated with a robot's position over time (The Banana Distribution is Gaussian)](docs/nonlinear_uncertainty_model_associated_with_robot_position_banana_shape_.ipynb)
 
 # [IMU](#)
