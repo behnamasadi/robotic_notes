@@ -5,11 +5,11 @@ One notebook per video of the series *from "what is an IMU" to sensor fusion* (2
 Each notebook has 30–47 questions in the video's order, easy ones first in each section, tagged by kind:
 `[explain]` in your own words · `[by hand]` on paper · `[compute]` on the real EuRoC MH_01 data · `[derive]` / `[prove]` · `[what if]` change one assumption, predict, then check · `[code]` implement a piece of the method, including find-the-bug and which-plot-is-which. Each ends with a mini-project that puts the whole video together.
 
-**Try each question before opening its solution.** Solutions are folded under *Solution*; every number in them is printed by code in the notebook, not typed.
+**Try each question before opening its solution.** Nothing is withheld: every question has its full solution right under it — the explanation folded under *Solution* (one click), and the solution code in a visible cell with its output. Code questions start with an attempt cell holding a skeleton (`def my_…` with `# TODO`); write yours there, then compare with the solution. Every number in a solution is printed by code in the notebook, not typed.
 
 Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matching notebook in `docs/`. Anything synthetic is labelled.
 
-**12a–12c** were added later and use the shorter format of the Lie series: 7–9 exercises, each a few numbered questions, with every solution checked against the video's numbers by hidden code. The question counts below are those numbered questions. Besides EuRoC MH_01, they use the TUM VI 111-hour static IMU log, reduced to a one-minute summary; each notebook's data cell says where to get the public log and how to make the summary (`TUMVI_SUMMARY`).
+**12a–12c** were added later and use the shorter format of the Lie series: 7–9 exercises, each a few numbered questions, with every solution checked against the video's numbers by code in its solution cell. The question counts below are those numbered questions. Besides EuRoC MH_01, they use the TUM VI 111-hour static IMU log, reduced to a one-minute summary; each notebook's data cell says where to get the public log and how to make the summary (`TUMVI_SUMMARY`).
 
 | # | Video | Questions | Notebook |
 |---|---|---|---|
