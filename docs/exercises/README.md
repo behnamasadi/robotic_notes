@@ -24,7 +24,7 @@ Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matc
 | 9 | Noise Density and Random Walk — Reading an IMU Datasheet | 32 | [09_imu_noise_model_exercises.ipynb](09_imu_noise_model_exercises.ipynb) |
 | 10 | Allan Variance — Measure Your IMU's Noise Yourself | 32 | [10_allan_variance_exercises.ipynb](10_allan_variance_exercises.ipynb) |
 | 11 | Magnetometer Calibration — Hard Iron, Soft Iron, and the Ellipsoid Fit | 40 | [11_mag_calibration_exercises.ipynb](11_mag_calibration_exercises.ipynb) |
-| 12 | A Kalman Filter on an IMU — Tilt Angle and Gyro Bias | 37 | [12_imu_kalman_tilt_exercises.ipynb](12_imu_kalman_tilt_exercises.ipynb) |
+| 12 | A Kalman Filter on an IMU — Tilt Angle and Gyro Bias | 38 | [12_imu_kalman_tilt_exercises.ipynb](12_imu_kalman_tilt_exercises.ipynb) |
 | 12a | Gauss–Markov Bias: When the Random Walk Is the Wrong Model, and How a Bias Joins the Filter State | 32 | [12a_gauss_markov_bias_exercises.ipynb](12a_gauss_markov_bias_exercises.ipynb) |
 | 12b | Allan Variance Is a Wavelet Variance — Fitting Every Noise at Once with GMWM | 31 | [12b_wavelet_variance_gmwm_exercises.ipynb](12b_wavelet_variance_gmwm_exercises.ipynb) |
 | 12c | Can a MEMS IMU Find North? Gyrocompassing and the Earth's Rate | 33 | [12c_gyrocompassing_exercises.ipynb](12c_gyrocompassing_exercises.ipynb) |
@@ -33,7 +33,7 @@ Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matc
 | 15 | Monocular Scale — Why One Camera Can't Measure Size, and an IMU Can | 35 | [15_vio_scale_exercises.ipynb](15_vio_scale_exercises.ipynb) |
 | 16 | Camera–IMU calibration with Kalibr | 40 | [16_kalibr_imu_cam_exercises.ipynb](16_kalibr_imu_cam_exercises.ipynb) |
 | 17 | The simplest VIO: loosely coupled fusion on the ESKF | 41 | [17_vio_loose_exercises.ipynb](17_vio_loose_exercises.ipynb) |
-| 18 | The MSCKF: using camera features without putting them in the state | 36 | [18_msckf_exercises.ipynb](18_msckf_exercises.ipynb) |
+| 18 | The MSCKF: using camera features without putting them in the state | 37 | [18_msckf_exercises.ipynb](18_msckf_exercises.ipynb) |
 | 19 | Is the Answer Right? Observability, Consistency, and the Overconfident EKF | 41 | [19_observability_consistency_exercises.ipynb](19_observability_consistency_exercises.ipynb) |
 | 20 | IMU pre-integration | 47 | [20_imu_preintegration_exercises.ipynb](20_imu_preintegration_exercises.ipynb) |
 | 21 | Marginalisation in a Sliding Window | 39 | [21_sliding_window_marginalization_exercises.ipynb](21_sliding_window_marginalization_exercises.ipynb) |
@@ -42,6 +42,6 @@ Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matc
 | 24 | The Heading Nobody Measured: why VIO yaw drifts, and what fixes it | 34 | [24_vio_yaw_exercises.ipynb](24_vio_yaw_exercises.ipynb) |
 | 25 | LiDAR-inertial odometry: why a LiDAR needs an IMU | 45 | [25_lio_basics_exercises.ipynb](25_lio_basics_exercises.ipynb) |
 
-**1,013 questions in total.**
+**1,015 questions in total.**
 
 Other series: [the Lie series](lie/README.md) (19 videos) and [the Adjustment & Reliability series](adjustment/README.md) (3 videos: reliability, the three forms of least squares, pre-analysis).
