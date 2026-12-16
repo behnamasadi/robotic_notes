@@ -1,6 +1,6 @@
 # Exercises for the IMU series
 
-One notebook per video of the series *from "what is an IMU" to sensor fusion* (28 videos: 1–25, and 12a–12c on sensor error modelling). Watch the video, then work through its notebook. Every question can be solved from what the video teaches.
+One notebook per video of the series *from "what is an IMU" to sensor fusion* (29 videos: 1–25, 2a on the statistics of noise, and 12a–12c on sensor error modelling). Watch the video, then work through its notebook. Every question can be solved from what the video teaches.
 
 Each notebook has 30–47 questions in the video's order, easy ones first in each section, tagged by kind:
 `[explain]` in your own words · `[by hand]` on paper · `[compute]` on the real EuRoC MH_01 data · `[derive]` / `[prove]` · `[what if]` change one assumption, predict, then check · `[code]` implement a piece of the method, including find-the-bug and which-plot-is-which. Each ends with a mini-project that puts the whole video together.
@@ -9,12 +9,13 @@ Each notebook has 30–47 questions in the video's order, easy ones first in eac
 
 Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matching notebook in `docs/`. Anything synthetic is labelled.
 
-**12a–12c** were added later and use the shorter format of the Lie series: 7–9 exercises, each a few numbered questions, with every solution checked against the video's numbers by code in its solution cell. The question counts below are those numbered questions. Besides EuRoC MH_01, they use the TUM VI 111-hour static IMU log, reduced to a one-minute summary; each notebook's data cell says where to get the public log and how to make the summary (`TUMVI_SUMMARY`).
+**2a and 12a–12c** were added later and use the shorter format of the Lie series: 7–9 exercises, each a few numbered questions, with every solution checked against the video's numbers by code in its solution cell. The question counts below are those numbered questions. 2a uses the EuRoC files in `data/euroc/MH_01_easy/mav0` and simulated noise. Besides EuRoC MH_01, 12a–12c use the TUM VI 111-hour static IMU log, reduced to a one-minute summary; each notebook's data cell says where to get the public log and how to make the summary (`TUMVI_SUMMARY`).
 
 | # | Video | Questions | Notebook |
 |---|---|---|---|
 | 1 | What Does an IMU Actually Measure? | 38 | [01_imu_measurement_model_exercises.ipynb](01_imu_measurement_model_exercises.ipynb) |
 | 2 | Why Your IMU Reads 8.2 Instead of 9.81 | 33 | [02_imu_rest_paradox_exercises.ipynb](02_imu_rest_paradox_exercises.ipynb) |
+| 2a | White Noise Explained: Variance, Covariance and the Delta in the IMU Noise Model | 41 | [02a_imu_noise_statistics_exercises.ipynb](02a_imu_noise_statistics_exercises.ipynb) |
 | 3 | Roll and Pitch from Gravity — and Why Yaw Is Unobservable | 33 | [03_imu_tilt_attitude_exercises.ipynb](03_imu_tilt_attitude_exercises.ipynb) |
 | 4 | Yaw Needs a Compass — the Tilt-Compensated Magnetometer | 31 | [04_mag_yaw_exercises.ipynb](04_mag_yaw_exercises.ipynb) |
 | 5 | Integrating a Gyroscope Without Gimbal Lock | 30 | [05_gyro_integration_exercises.ipynb](05_gyro_integration_exercises.ipynb) |
@@ -42,6 +43,6 @@ Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matc
 | 24 | The Heading Nobody Measured: why VIO yaw drifts, and what fixes it | 34 | [24_vio_yaw_exercises.ipynb](24_vio_yaw_exercises.ipynb) |
 | 25 | LiDAR-inertial odometry: why a LiDAR needs an IMU | 45 | [25_lio_basics_exercises.ipynb](25_lio_basics_exercises.ipynb) |
 
-**1,015 questions in total.**
+**1,056 questions in total.**
 
 Other series: [the Lie series](lie/README.md) (19 videos) and [the Adjustment & Reliability series](adjustment/README.md) (3 videos: reliability, the three forms of least squares, pre-analysis).
