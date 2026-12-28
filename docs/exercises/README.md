@@ -54,4 +54,6 @@ Data: EuRoC MH_01 (`imu0` and the ground truth), loaded the same way as the matc
 
 **1,486 questions in total.**
 
+**Factor graphs, GTSAM and SLAM** (elimination, Bayes tree, iSAM2, marginalization, LiDAR, LiDAR-inertial, VIO): [fg/README.md](fg/README.md).
+
 Other series: [the Lie series](lie/README.md) (19 videos) and [the Adjustment & Reliability series](adjustment/README.md) (3 videos: reliability, the three forms of least squares, pre-analysis).
