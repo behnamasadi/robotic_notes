@@ -449,7 +449,6 @@ uv pip install --python .venv/bin/python gtsam==4.2.2 "numpy<2" scipy matplotlib
 - [Pose Graph SLAM from Scratch](docs/pose_graph_slam.ipynb)
 - [nano-pgo](https://github.com/gisbi-kim/nano-pgo)
 - [General Graph Optimization g2o explained](docs/g2o.md)
-- [The Victoria Park dataset (2D SLAM with landmarks)](docs/victoria_park_dataset.md)
 - [Victoria Park SLAM, step by step](docs/victoria_park_slam.ipynb)  
 - [Factor Graphs, Bayes Trees, and iSAM2 (with GTSAM)](docs/factor_graph.ipynb)  
 - [Resilient Autonomy in Perceptually-degraded Environments](https://www.youtube.com/watch?v=L0PQKxU8cps)  

@@ -54,7 +54,7 @@ Refs: [1](https://github.com/miquelmassot/g2o-python)
 
 ## g2o Format
 
-For the text format of the other 2D dataset in `data/slam`, see [the Victoria Park dataset](victoria_park_dataset.md).
+For the text format of the other 2D dataset in `data/slam`, see [victoria_park_slam.ipynb](victoria_park_slam.ipynb).
 
 In a graph-based optimization problem, you typically have a set of variables (also known as nodes) and constraints (also known as edges) between these variables. The g2o format provides a way to express these variables and constraints in a text-based file.
 
