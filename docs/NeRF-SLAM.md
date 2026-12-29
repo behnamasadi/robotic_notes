@@ -8,23 +8,30 @@
 
 
 
-cmake -DPYTHON_LIBRARY=/home/behnam/anaconda3/envs/NeRF-SLAM/lib/libpython3.8.so \
--DPYTHON_INCLUDE_DIR=/home/behnam/anaconda3/envs/NeRF-SLAM/include/python3.8 \
--DPYTHON_EXECUTABLE=/home/behnam/anaconda3/envs/NeRF-SLAM/bin/python3
+Create the Python 3.8 environment with uv. The shared library and the headers live in the interpreter uv manages, not in `.venv`:
+
+```shell
+uv venv --managed-python --python 3.8.20
+PY_BASE=$(.venv/bin/python -c "import sys; print(sys.base_prefix)")
+```
+
+cmake -DPYTHON_LIBRARY=$PY_BASE/lib/libpython3.8.so \
+-DPYTHON_INCLUDE_DIR=$PY_BASE/include/python3.8 \
+-DPYTHON_EXECUTABLE=$PWD/.venv/bin/python3
 
 
 
-/home/behnam/usr/bin/cmake ./thirdparty/gtsam  -DGTSAM_PYTHON_VERSION=3.8.10 -DGTSAM_BUILD_PYTHON=1 -DPython3_LIBRARY=/home/behnam/anaconda3/envs/NeRF-SLAM/lib/libpython3.8.so \
--DPython3_INCLUDE_DIR=/home/behnam/anaconda3/envs/NeRF-SLAM/include/python3.8 \
--DPython3_EXECUTABLE=/home/behnam/anaconda3/envs/NeRF-SLAM/bin/python3 -B build_gtsam
+/home/behnam/usr/bin/cmake ./thirdparty/gtsam  -DGTSAM_PYTHON_VERSION=3.8.20 -DGTSAM_BUILD_PYTHON=1 -DPython3_LIBRARY=$PY_BASE/lib/libpython3.8.so \
+-DPython3_INCLUDE_DIR=$PY_BASE/include/python3.8 \
+-DPython3_EXECUTABLE=$PWD/.venv/bin/python3 -B build_gtsam
 
 
 cmake -DPython3_EXECUTABLE=/usr/local/bin/python3.8 
 DPython3_FIND_STRATEGY=VERSION
 
-/home/behnam/anaconda3/envs/NeRF-SLAM/lib/libpython3.8.so
-/home/behnam/anaconda3/envs/NeRF-SLAM/include/python3.8
-/home/behnam/anaconda3/envs/NeRF-SLAM/bin/python3
+$PY_BASE/lib/libpython3.8.so
+$PY_BASE/include/python3.8
+$PWD/.venv/bin/python3
 
 
 

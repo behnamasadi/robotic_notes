@@ -94,34 +94,35 @@ cmake --build build --parallel
 
 ### Python Dependencies
 
-```
-conda create -n robotic_notes  python=3.12 -y
-conda activate robotic_notes
-cd /home/$USER/anaconda3/envs/robotic_notes/
-```
-
-Create this soft link.
+The Python environment is managed with [uv](https://docs.astral.sh/uv/). If you don't have it yet:
 
 ```
-ln -s /home/$USER/workspace/robotic_notes /home/$USER/anaconda3/envs/robotic_notes/src
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-Install the python packages:
+From the root of this repository, create the environment (in `.venv`) and activate it:
+
 ```
-conda install -c conda-forge opencv
-pip install graphslam
-conda install conda-forge::gtsam
-conda install conda-forge::matplotlib
-conda install conda-forge::plotly
-conda install -c conda-forge jupyterlab
-pip install ahrs
-pip install pyceres
-pip install liegroups
-pip install rerun-sdk[notebook]==0.29.2
-pip install "gradio_rerun==0.29.2"
-pip install "gradio==6.5.1"
-pip install ipykernel
-pip install jupyterlab
+uv venv --python 3.12
+source .venv/bin/activate
+```
+
+Install the Python packages:
+
+```
+uv pip install gtsam scipy pandas opencv-python matplotlib plotly \
+  graphslam ahrs pyceres \
+  "liegroups @ git+https://github.com/utiasSTARS/liegroups" \
+  "rerun-sdk[notebook]==0.29.2" "gradio_rerun==0.29.2" "gradio==6.5.1" \
+  ipykernel jupyterlab
+```
+
+The [factor graph exercises](docs/exercises/fg/README.md) need their own environment: they use `gtsam==4.2.2`, which requires `numpy<2`, while `rerun-sdk` requires `numpy>=2`.
+
+```
+cd docs/exercises/fg
+uv venv --python 3.11
+uv pip install --python .venv/bin/python gtsam==4.2.2 "numpy<2" scipy matplotlib jupyter
 ```
 
 
@@ -447,7 +448,9 @@ pip install jupyterlab
 - [Active Exposure Control for Robust Visual Odometry in HDR Environments](docs/active_exposure_control_HDR_environments.md)
 - [Pose Graph SLAM from Scratch](docs/pose_graph_slam.ipynb)
 - [nano-pgo](https://github.com/gisbi-kim/nano-pgo)
-- [General Graph Optimization g2o explained](docs/g2o.md)  
+- [General Graph Optimization g2o explained](docs/g2o.md)
+- [The Victoria Park dataset (2D SLAM with landmarks)](docs/victoria_park_dataset.md)
+- [Victoria Park SLAM, step by step](docs/victoria_park_slam.ipynb)  
 - [Factor Graphs, Bayes Trees, and iSAM2 (with GTSAM)](docs/factor_graph.ipynb)  
 - [Resilient Autonomy in Perceptually-degraded Environments](https://www.youtube.com/watch?v=L0PQKxU8cps)  
 - [HBA Large-Scale LiDAR Mapping Module](https://github.com/hku-mars/HBA)  

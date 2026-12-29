@@ -38,21 +38,23 @@ git clone https://github.com/miquelmassot/g2o-python
 git submodule update --init
 ```
 
-Then in the **activated conda** environment: 
+Then in the **activated uv** environment (`source .venv/bin/activate`): 
 
 ```shell
-pip install -U -v .
+uv pip install -U -v .
 ```
 
-or if you want to install it locally:
+or, without activating it, by naming the environment:
 
 ```shell
-pip install -U --user -v .
+uv pip install --python /path/to/.venv/bin/python -U -v .
 ```
 
 Refs: [1](https://github.com/miquelmassot/g2o-python)
 
 ## g2o Format
+
+For the text format of the other 2D dataset in `data/slam`, see [the Victoria Park dataset](victoria_park_dataset.md).
 
 In a graph-based optimization problem, you typically have a set of variables (also known as nodes) and constraints (also known as edges) between these variables. The g2o format provides a way to express these variables and constraints in a text-based file.
 

@@ -460,12 +460,12 @@ So Gradio handles the UI and button events, while Rerun handles the 2D/3D visual
 ## Minimal example in this repo
 
 File:
-- `src/scripts/gradio_rerun_minimal.py`
+- `scripts/gradio_rerun_minimal.py`
 
 Run:
 
 ```bash
-python /home/$USER/anaconda3/envs/robotic_notes/src/scripts/gradio_rerun_minimal.py
+uv run --no-project python scripts/gradio_rerun_minimal.py
 ```
 
 

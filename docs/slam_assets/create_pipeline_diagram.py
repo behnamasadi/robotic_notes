@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
@@ -105,7 +107,7 @@ ax.text(10.5, 6, equation_text, fontsize=8, family='monospace',
         bbox=dict(boxstyle='round', facecolor='wheat', alpha=0.3))
 
 plt.tight_layout()
-plt.savefig('/home/behnam/anaconda3/envs/PyTorchTutorial/src/SLAM/pipeline_diagram.png', 
+plt.savefig(Path(__file__).parent / 'pipeline_diagram.png', 
             dpi=300, bbox_inches='tight')
 print("✅ Pipeline diagram saved!")
 plt.close()
@@ -160,7 +162,7 @@ ax3.set_title('Image Coordinate System (Pixels)', fontsize=14, fontweight='bold'
 ax3.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/behnam/anaconda3/envs/PyTorchTutorial/src/SLAM/coordinate_systems.png', 
+plt.savefig(Path(__file__).parent / 'coordinate_systems.png', 
             dpi=300, bbox_inches='tight')
 print("✅ Coordinate systems diagram saved!")
 
