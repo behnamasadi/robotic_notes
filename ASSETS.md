@@ -9,7 +9,8 @@ The textbooks this repo refers to are **not redistributed here**. They are third
 they are freely available from their authors or publishers, and carrying ~130 MB of PDFs in git
 history made every clone slow for everyone who forked the repo.
 
-Download them yourself into `pdf/` (which is git-ignored):
+Download them yourself into `pdf/`. PDFs are not git-ignored: any PDF that is committed goes
+through Git LFS (`*.pdf` in `.gitattributes`).
 
 | Book | Where to get it |
 |---|---|
@@ -32,7 +33,7 @@ curl -L -o pdf/quaternion_kinematics_esekf.pdf https://arxiv.org/pdf/1711.02508
 ## 2. Repository assets — Git LFS
 
 Binary assets that genuinely belong to this repo (simulation meshes and textures, figures,
-animated GIFs, notebooks with embedded output, benchmark ground-truth trajectories) are stored
+PDFs, animated GIFs, notebooks with embedded output, benchmark ground-truth trajectories) are stored
 with **Git LFS**. They total well under 100 MB, which fits comfortably in GitHub's free LFS
 allowance.
 
