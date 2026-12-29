@@ -9,3 +9,15 @@ extend-exclude = [
 
 [lint]
 select = ["E9", "F63", "F7", "F82"]
+
+# These notebooks load names from other notebooks at run time, take("<notebook>", [names], globals()),
+# so ruff cannot see where those names are defined.
+[lint.per-file-ignores]
+"docs/vio_yaw.ipynb" = ["F821"]
+"docs/vins_mono_pipeline.ipynb" = ["F821"]
+"docs/lidar_inertial_odometry.ipynb" = ["F821"]
+"docs/exercises/19_observability_consistency_exercises.ipynb" = ["F821"]
+"docs/exercises/21_sliding_window_marginalization_exercises.ipynb" = ["F821"]
+"docs/exercises/23_vins_pipeline_exercises.ipynb" = ["F821"]
+"docs/exercises/24_vio_yaw_exercises.ipynb" = ["F821"]
+"docs/exercises/25_lio_basics_exercises.ipynb" = ["F821"]

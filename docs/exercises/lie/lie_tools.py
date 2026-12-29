@@ -1,7 +1,7 @@
 """Small shared helpers for the Lie-series exercise notebooks (numpy only).
 
 Notation is that of Sola, Deray & Atchuthan, "A micro Lie theory for state estimation in
-robotics" (arXiv 1812.01537, ../../../pdf/A_micro_Lie_theory_for_state_estimation_in_robotics.pdf):
+robotics" (arXiv 1812.01537, https://arxiv.org/abs/1812.01537):
 right-plus by default, and a pose tangent vector is tau = [rho; theta], translation first.
 Equation numbers in the comments are the paper's.
 

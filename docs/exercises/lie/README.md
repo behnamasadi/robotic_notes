@@ -9,8 +9,8 @@ little code on EuRoC MH_01 or on a simulation, the same data the video uses.
 number in them is printed by code in the notebook, not typed.
 
 **Notation** is that of the paper the series follows, Solà, Deray & Atchuthan,
-[*A micro Lie theory for state estimation in robotics*](../../../pdf/A_micro_Lie_theory_for_state_estimation_in_robotics.pdf)
-(arXiv 1812.01537; [cheat sheet](../../../pdf/Lie_theory_cheat_sheet.pdf)): right-⊕ and right-⊖
+[*A micro Lie theory for state estimation in robotics*](https://arxiv.org/abs/1812.01537)
+(arXiv 1812.01537; [cheat sheet](https://github.com/artivis/manif/blob/devel/paper/Lie_theory_cheat_sheet.pdf)): right-⊕ and right-⊖
 unless a question says otherwise, and a pose tangent vector is $\boldsymbol\tau = [\boldsymbol\rho;\boldsymbol\theta]$,
 translation first. Equation numbers in the notebooks are the paper's. The longer companion
 notebook is [lie_group_lie_algebra.ipynb](../../lie_group_lie_algebra.ipynb).
